@@ -6,6 +6,6 @@ import static org.junit.Assert.assertEquals;
 public class AppTest {
     @Test
     public void testGetGreeting() {
-        assertEquals("Hello DevOps ERROR", App.getGreeting());
+        assertEquals("Hello DevOps", App.getGreeting());
     }
 }
